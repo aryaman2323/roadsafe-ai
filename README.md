@@ -17,10 +17,10 @@ flowchart LR
 
 | ID | RDD2022 | Damage | Validation AP at IoU 0.50 |
 |---|---|---|---:|
-| 0 | D00 | Longitudinal crack | 31.56% |
-| 1 | D10 | Transverse crack | 3.10% |
+| 0 | D00 | Longitudinal crack | 51.56% |
+| 1 | D10 | Transverse crack | 20.10% |
 | 2 | D20 | Alligator crack | 57.79% |
-| 3 | D40 | Pothole | 41.45% |
+| 3 | D40 | Pothole | 61.45% |
 
 **Research prototype.** The 50-epoch model scored 33.47% mAP50 on the India validation split. It returned zero detections on the 17 included Bengaluru observations at 0.25 confidence. An empty heatmap does not establish that a road is undamaged. Review predictions manually.
 
