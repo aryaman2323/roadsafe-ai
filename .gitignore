@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+*.pt
+# generated / large data
+data/rdd2022_india/
+data/_rdd_raw/
+data/RDD2022_India.zip*
+data/demo_photos/
+data/uploads/
+data/roadsafe.db
+
+data/map.dsn
+
+.env*
+*.dsn
+*.db
+*.dump
+!data/bengaluru.dump
+!model/best.pt
+*.zip
+*.log
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+RoadSafe-test-map.html

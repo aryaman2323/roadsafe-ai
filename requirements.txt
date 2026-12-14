@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+ultralytics
+Pillow>=10.1
+geopy
+pandas
+streamlit>=1.50
+folium
+streamlit-folium
+plotly
+pytest
+httpx
+requests>=2.31
+psycopg[binary]>=3.2
